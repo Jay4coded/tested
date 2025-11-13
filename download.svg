@@ -1,0 +1,31 @@
+<svg width="256" height="256" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg">
+  <!-- terminal body -->
+  <rect x="16" y="32" width="224" height="192" rx="16" fill="#050608" stroke="#22ff88" stroke-width="4"></rect>
+
+  <!-- title bar -->
+  <rect x="16" y="32" width="224" height="30" rx="16" fill="#050608" stroke="#22ff88" stroke-width="4"></rect>
+
+  <!-- window buttons -->
+  <circle cx="40" cy="47" r="4" fill="#22ff88"></circle>
+  <circle cx="56" cy="47" r="4" fill="#22ff88"></circle>
+  <circle cx="72" cy="47" r="4" fill="#22ff88"></circle>
+
+  <!-- prompt text -->
+  <text x="34" y="120" fill="#22ff88" font-family="monospace" font-size="28">
+    jay4&gt; _
+  </text>
+
+  <!-- lock badge (bottom-right corner) -->
+  <rect x="188" y="156" width="44" height="44" rx="8" fill="#050608" stroke="#22ff88" stroke-width="3"></rect>
+
+  <!-- lock shackle -->
+  <path d="M200 170
+           C200 158 220 158 220 170
+           V176" fill="none" stroke="#22ff88" stroke-width="3"></path>
+
+  <!-- lock body -->
+  <rect x="202" y="176" width="24" height="16" rx="3" fill="#050608" stroke="#22ff88" stroke-width="3"></rect>
+
+  <!-- keyhole -->
+  <circle cx="214" cy="183" r="3" fill="#22ff88"></circle>
+</svg>
